@@ -24,19 +24,19 @@ const imageAltText = "purple and blue abstract background";
  * Sort description that expands on your title on the Home component.
  */
 const description =
-  "I'm a UI/UX student studying at Barnett Technical University. I enjoy creating unique and simplistic user interfaces in creative ways.";
+  "I am an enthusiastic Computer Science graduate and web developer, driven by innovation and a dedication to great user experiences. Skilled in front-end and back-end technologies, I build high-performance web apps and love turning ideas into reality.";
 
 /**
  * List of some of skills or technologies you work on, are learning,
  * passionate about, or enjoy,
  */
 const skillsList = [
-  "Web design",
+  "Web developer",
   "User experience",
   "Inclusive design",
-  "Focus group testing",
+  "Frontend developer",
   "Mobile user interfaces",
-  "Graphic design",
+  "Wordpress developer",
 ];
 
 /**

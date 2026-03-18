@@ -24,15 +24,15 @@ import "./styles.css";
  * If you don't have one of the social sites listed, leave it as an empty string.
  */
 const siteProps = {
-  name: "Alexandrie Grenier",
-  title: "Web Designer & Content Creator",
-  email: "alex@example.com",
-  gitHub: "microsoft",
-  instagram: "microsoft",
-  linkedIn: "satyanadella",
-  medium: "",
-  twitter: "microsoft",
-  youTube: "Code",
+  name: "VaishnavK",
+  title: "Web Developer",
+  email: "kvaishnavkvaishnav46@gmail.com",
+  gitHub: "https://github.com/Vaishnav18k",
+  instagram: "https://www.instagram.com/waving_vaishnav_/",
+  linkedIn: "https://www.linkedin.com/in/vaishnav-k-2272442b0/",
+  // medium: "",
+  // twitter: "microsoft",
+  // youTube: "Code",
 };
 
 const primaryColor = "#4E567E";
